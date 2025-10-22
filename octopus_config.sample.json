@@ -1,0 +1,6 @@
+{
+  "api_key": "sk_live_YOUR_API_KEY_HERE",
+  "mpan": "YOUR_MPAN_NUMBER_HERE",
+  "serial_number": "YOUR_METER_SERIAL_HERE",
+  "octopus_start_date": "YYYY-MM-DD"
+}
